@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيد ميلاد سعيد ❤️</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ffe1ec, #fff6f9, #ffd1e2);
+  color: #7c294c;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  padding: 40px 20px;
+  max-width: 750px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 38px;
+  color: #d63384;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: rgba(255,255,255,0.8);
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #e7a5c0;
+  margin-bottom: 25px;
+}
+
+button {
+  border: none;
+  border-radius: 30px;
+  padding: 14px 28px;
+  font-size: 17px;
+  background: #e75491;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #c93475;
+}
+
+#message {
+  display: none;
+  margin-top: 25px;
+  font-size: 20px;
+  line-height: 2;
+}
+
+#story {
+  display: none;
+  margin-top: 20px;
+  line-height: 2;
+  font-size: 18px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 6s linear infinite;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) rotate(0); opacity: 0; }
+  20% { opacity: 0.7; }
+  100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+footer {
+  margin-top: 30px;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>كل عام وانتي بخير يا أجمل إنسانة ❤️</h1>
+<p class="subtitle">اليوم مو يوم عادي، اليوم يوم ميلاد شخص غالي على قلبي.</p>
+
+<div class="card">
+  <h2>🎂 هديتك الصغيرة</h2>
+  <p>عندي كلام وايد بخاطري، اضغطي تحت عشان تقرينه.</p>
+  <button onclick="openGift()">افتحي هديتك 🎁</button>
+
+  <div id="message">
+    <div id="lines"></div>
+    <button onclick="showStory()">وآخر شي... قصة صغيرة ✨</button>
+  </div>
+
+  <div id="story">
+    <h2>قصتنا الصغيرة 💗</h2>
+    <p>
+      في يوم من الأيام، دخلت إنسانة حياتي من دون ما تدري
+      إنها بتصير من أجمل الأشياء فيها.
+      ومع الأيام صار وجودها فرحة، وصوتها راحة،
+      وضحكتها شي أتمنى ما يغيب عن أيامي.
+      واليوم بعيد ميلادها، أتمنى لها دنيا كلها فرح،
+      وأيام حلوة تشبه قلبها،
+      وأن كل سنة تمر عليها تكون أجمل من اللي قبلها.
+      وأتمنى تظل الذكريات الحلوة بيننا تكبر يوم بعد يوم.
+    </p>
+    <p>عيد ميلاد سعيد يا أجمل صدفة وأحلى حكاية 🎂💕</p>
+  </div>
+</div>
+
+<footer>صُنع بكل الحب ❤️</footer>
+</div>
+
+<script>
+const loveLines = [
+"كل عام وانتي أجمل شي صار بحياتي ❤️",
+"وجودج يخلّي كل يوم أحلى.",
+"ضحكتج عندي بالدنيا تسوى وايد.",
+"أتمنى لج فرح ما ينتهي.",
+"انتي شخص مميز بطريقة ما تنوصف.",
+"ربي يحفظ لج قلبج الجميل.",
+"كل سنة وانتي أقرب للسعادة.",
+"أتمنى كل أحلامج تصير حقيقة.",
+"انتي تستاهلين كل الأشياء الحلوة.",
+"يوم ميلادج فرحة حتى للي يحبج.",
+"كل يوم أتمنى لج الخير.",
+"يا زين هاليوم اللي انولدتي فيه.",
+"عسى أيامچ كلها أفراح.",
+"انتي من الناس اللي وجودهم نعمة.",
+"أتمنى لج راحة بال طول العمر.",
+"كل سنة وضحكتج تنور الدنيا.",
+"ربي يبعد عنج كل حزن.",
+"انتي غالية وايد.",
+"أتمنى لج مستقبل كله نجاح.",
+"كل لحظة حلوة تستاهلينها.",
+"عسى قلبج دوم مرتاح.",
+"يا أجمل من كل الكلام.",
+"أتمنى لج أيام مليانة حب وفرح.",
+"كل سنة وانتي بخير وسلام.",
+"وجودج يضيف للدنيا لون حلو.",
+"عسى الحظ يرافقج بكل خطوة.",
+"ربي يحقق لج اللي تتمنينه.",
+"انتي تستاهلين أجمل الأقدار.",
+"كل سنة وانتي أقوى وأسعد.",
+"يا رب ما تشوفين إلا الخير.",
+"أتمنى لج ضحكات من القلب.",
+"كل عام وانتي نور لكل اللي حولج.",
+"عسى الفرح يسكن قلبج.",
+"يا أحلى من مرّ على أيامي.",
+"أتمنى لج حياة مليانة إنجازات.",
+"كل سنة وانتي بخير يا الغالية.",
+"ربي يكتب لج أجمل الأيام.",
+"عسى السعادة ما تفارقج.",
+"كل أمنياتج تصير واقع.",
+"عيد ميلاد سعيد يا أجمل إنسانة.",
+"وهذي آخر وحدة، بس الكلام الحلو عنج ما يخلص ❤️"
+];
+
+function openGift() {
+  document.getElementById("message").style.display = "block";
+  let linesHTML = "";
+  loveLines.forEach((line, i) => {
+    linesHTML += `<p>${i + 1}. ${line}</p>`;
+  });
+  document.getElementById("lines").innerHTML = linesHTML;
+}
+
+function showStory() {
+  document.getElementById("story").style.display = "block";
+  document.getElementById("story").scrollIntoView({behavior:"smooth"});
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+  heart.style.animationDuration = (4 + Math.random() * 5) + "s";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 9000);
+}
+
+setInterval(createHeart, 600);
+</script>
+
+</body>
+</html>
